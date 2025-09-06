@@ -1,0 +1,306 @@
+2025-09-06 16:56:22 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 16:56:22 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 16:59:01 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 16:59:01 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 16:59:04 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:01:49 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\AppData\Local\Temp\testng-eclipse--1771123986\testng-customsuite.xml"
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\AppData\Local\Temp\testng-eclipse--1771123986\testng-customsuite.xml
+
+2025-09-06 17:01:49 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@235f4c10: 33 ms
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@751d3241: 9 ms
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@76a36b71: 7 ms
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@172ca72b: 5 ms
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@60d8c0dc: 4 ms
+2025-09-06 17:01:49 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4204541c: 0 ms
+2025-09-06 17:06:03 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:06:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:06:04 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:06:05 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:06:05 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:06:06 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:06:06 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:06:06 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:06:25 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng2.xml"
+2025-09-06 17:06:25 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng2.xml
+
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:06:27 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:06:28 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:06:28 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:06:28 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:06:29 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:06:29 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:06:29 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:06:29 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:06:29 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:06:29 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:06:30 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:06:30 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:06:30 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:07:41 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:07:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:11:31 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:11:31 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:18:23 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:18:23 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:18:26 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:24:16 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:24:16 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:26:29 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:26:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:26:31 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:35:28 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:35:28 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:39:00 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:39:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:39:05 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:39:05 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:39:06 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:39:06 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:39:06 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:39:06 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:39:38 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:39:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:40:06 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:40:06 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:40:11 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:40:11 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:40:11 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:40:12 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:40:12 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:40:12 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:41:00 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:41:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:41:20 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:41:20 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:41:25 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:41:25 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:41:26 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:41:26 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:41:26 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:41:26 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:42:16 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:42:16 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:42:29 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:42:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:42:34 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:42:34 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:42:34 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:42:35 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:42:35 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:42:35 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:43:32 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:43:32 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:50:02 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:50:02 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:50:06 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:50:07 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:50:07 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:50:08 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:50:08 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:50:08 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:53:57 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:53:58 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 17:54:00 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 17:54:00 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 17:54:01 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 17:54:01 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 17:54:01 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 17:54:01 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 17:54:46 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 17:54:46 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 18:00:14 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 18:00:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 18:00:58 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 18:00:58 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng.xml
+
+2025-09-06 18:01:01 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:01:02 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:01:02 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:01:03 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:01:03 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:01:03 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:01:40 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng2.xml"
+2025-09-06 18:01:40 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng2.xml
+
+2025-09-06 18:01:42 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:01:42 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:01:43 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:01:43 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:01:43 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:01:43 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:01:44 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:01:44 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:01:44 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:01:44 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:01:44 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:01:44 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:02:07 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng2.xml"
+2025-09-06 18:02:07 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng2.xml
+
+2025-09-06 18:02:08 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:02:08 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:02:09 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:02:10 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:02:10 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:02:10 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:02:10 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:02:10 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:02:10 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:02:11 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:02:11 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:02:11 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:23:01 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng2.xml"
+2025-09-06 18:23:01 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\OpenCart\testng2.xml
+
+2025-09-06 18:23:03 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:23:03 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:23:03 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:23:05 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:23:05 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:23:05 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 18:23:05 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 18:23:05 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 18:23:06 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 18:23:07 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 18:23:07 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 18:23:07 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 20:09:31 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 20:09:34 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 20:09:34 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 20:09:34 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 20:09:35 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 20:09:35 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 20:09:35 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:21:21 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:21:25 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:21:25 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:21:25 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:21:26 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:21:26 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:21:26 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:33:58 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:34:01 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:34:01 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:34:01 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:34:02 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:34:02 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:34:02 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:34:28 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:34:31 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:34:31 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:34:31 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:34:32 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:34:32 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:34:32 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:38:10 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:38:13 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:38:13 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:38:14 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:38:14 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:38:14 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:38:14 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:38:44 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:38:47 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:38:47 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:38:47 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:38:48 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:38:48 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:38:48 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:39:01 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:39:04 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:39:04 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:39:04 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:39:05 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:39:05 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:39:05 DEBUG Tc0001_NewRegistration:46 - debug logs...
+2025-09-06 21:39:13 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\User\eclipse-workspace\OpenCart\testng.xml"
+2025-09-06 21:39:16 INFO  Tc0001_NewRegistration:15 - launch project
+2025-09-06 21:39:16 INFO  Tc0001_NewRegistration:20 - click my accounts
+2025-09-06 21:39:16 INFO  Tc0001_NewRegistration:25 - Providing customer details
+2025-09-06 21:39:17 INFO  Tc0001_NewRegistration:36 - Validating validation message
+2025-09-06 21:39:17 ERROR Tc0001_NewRegistration:45 - testing failed
+2025-09-06 21:39:17 DEBUG Tc0001_NewRegistration:46 - debug logs...

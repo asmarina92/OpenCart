@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-06T18:23:01 MYT" name="Suite" finished-at="2025-09-06T18:23:08 MYT" duration-ms="6740">
+    <groups>
+    </groups>
+    <test started-at="2025-09-06T18:23:01 MYT" name="ChromeTest" finished-at="2025-09-06T18:23:05 MYT" duration-ms="3848">
+      <class name="testCases.Tc0001_NewRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Tc0001_NewRegistration@4b3a45f1]" started-at="2025-09-06T18:23:01 MYT" name="setup" finished-at="2025-09-06T18:23:03 MYT" duration-ms="1914" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.Tc0001_NewRegistration@4b3a45f1]" started-at="2025-09-06T18:23:03 MYT" name="verify_account_registration" finished-at="2025-09-06T18:23:05 MYT" duration-ms="1831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Tc0001_NewRegistration@4b3a45f1]" started-at="2025-09-06T18:23:05 MYT" name="tearDown" finished-at="2025-09-06T18:23:05 MYT" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.Tc0001_NewRegistration -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2025-09-06T18:23:01 MYT" name="FirefoxTest" finished-at="2025-09-06T18:23:08 MYT" duration-ms="6740">
+      <class name="testCases.Tc0001_NewRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.Tc0001_NewRegistration@40cb698e]" started-at="2025-09-06T18:23:01 MYT" name="setup" finished-at="2025-09-06T18:23:05 MYT" duration-ms="4051" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCases.Tc0001_NewRegistration@40cb698e]" started-at="2025-09-06T18:23:05 MYT" name="verify_account_registration" finished-at="2025-09-06T18:23:07 MYT" duration-ms="2103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.Tc0001_NewRegistration@40cb698e]" started-at="2025-09-06T18:23:07 MYT" name="tearDown" finished-at="2025-09-06T18:23:08 MYT" duration-ms="567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.Tc0001_NewRegistration -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>
